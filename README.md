@@ -10,19 +10,19 @@
 
 I teach beginners using Scratch, HTML and C++. Across programming and community workshops, I’ve led at least six in-person sessions for around 100 participants.
 
-## Selected work
+## Explore the projects · جرّب المشاريع
 
-### [Digital Awareness · الوعي الرقمي](https://github.com/aboodezeyad-ship-it/digital-awareness-platform)
+### [Digital Awareness · الوعي الرقمي](https://digital-aw.netlify.app/)
 
 I designed the [Arabic workshop site](https://digital-aw.netlify.app/), wrote the learning materials and facilitated a five-hour session on online safety. The site covers privacy, account protection and recognizing digital scams.
 
-### [Community Theatre · التدريب المسرحي](https://github.com/aboodezeyad-ship-it/theatre-training-jerash)
+### [Community Theatre · التدريب المسرحي](https://spiffy-florentine-be9f05.netlify.app/)
 
 A single-page resource for theatre workshops in Jerash Camp. Participants can revisit the Arabic material after a session without installing an app.
 
-### [Health Guide · دليل الصحة](https://github.com/aboodezeyad-ship-it/health-guide-ai)
+### [Health Guide · دليل الصحة](https://taupe-concha-0bab8b.netlify.app/)
 
-An Arabic, right-to-left interface for recording blood pressure and glucose readings. I’m developing this educational prototype with HTML, CSS and JavaScript.
+An Arabic learning tool with interactive 3D anatomy, a virtual microscope and a guided assessment. Try it with sample readings. It is designed for education and cannot diagnose medical conditions.
 
 ## Collaboration
 
